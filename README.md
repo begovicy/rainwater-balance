@@ -37,3 +37,13 @@ Reproduce the media with Pillow and FFmpeg installed (and the solver dependencie
 This is a daily accounting model, not a site-specific design or drinking-water safety assessment. Daily ordering conventions illustrate sensitivity, not guaranteed physical upper/lower bounds. The sample rainfall is fabricated, not Turkish or other measured climate data. Stress factors are scenarios, not forecasts. Local building codes, structural loads, treatment, overflow drainage, seasonal variability, water quality and site engineering are outside this model. Do not size or install critical water infrastructure solely from the results.
 
 MIT licensed. See [security](SECURITY.md).
+
+### Additional diagnostics
+
+Simulation timeline now includes monthly water accounting, carried storage, partial-month date ranges, unmet demand and volume coverage (null without demand). It uses the same daily model, not a potable-water or site design recommendation.
+
+![Computed diagnostic walkthrough](docs/diagnostics.gif)
+
+[MP4](docs/diagnostics.mp4) | [Result still](docs/diagnostics.png)
+
+Reproduce with Python, Pillow and FFmpeg and the project runtime: python tools/render_diagnostics.py. All numbers are generated from the implementation and bundled or temporary synthetic example data.

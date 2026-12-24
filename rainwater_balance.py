@@ -157,6 +157,24 @@ def simulate(days, design, capacity_l, initial_fraction=0.0, order="rain-first",
               "total_balance_residual_l":math.fsum([start,received,-supplied,-spilled,-stored])}
     if timeline:
         result["timeline"]=history
+        result["monthly"]=monthly_summary(history,start)
+    return result
+
+
+def monthly_summary(history,initial):
+    """Calendar-month accounting, preserving partial months and carryover."""
+    from itertools import groupby
+    result=[]
+    for month,rows in groupby(history,key=lambda r:r["date"][:7]):
+        rows=list(rows)
+        totals={key:math.fsum(r[key] for r in rows) for key in ("inflow_l","demand_l","served_l","unmet_l","overflow_l")}
+        end=rows[-1]["storage_l"]
+        active=sum(r["demand_l"]>0 for r in rows)
+        result.append({"month":month,"first_date":rows[0]["date"],"last_date":rows[-1]["date"],
+            "days":len(rows),"demand_days":active,"initial_storage_l":initial,"final_storage_l":end,
+            **totals,"volume_coverage":totals["served_l"]/totals["demand_l"] if totals["demand_l"] else None,
+            "balance_residual_l":math.fsum((initial,totals["inflow_l"],-totals["served_l"],-totals["overflow_l"],-end))})
+        initial=end
     return result
 
 
