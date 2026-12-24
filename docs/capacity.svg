@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" role="img" aria-labelledby="title desc">
+<title id="title">Rainwater storage sensitivity</title><desc id="desc">Volume and day coverage from a synthetic rainfall and demand sequence, across both daily order conventions and stress assumptions.</desc>
+<rect width="880" height="440" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#24282b">
+<text x="24" y="28" font-size="19" font-weight="bold">Capacity sensitivity</text>
+<text x="24" y="49" font-size="12" fill="#555">Worst result across evaluated scenarios and daily orders; fabricated 365-day input.</text>
+<path d="M85 333.0H835" stroke="#dbe0e3"/><text x="75" y="337.0" font-size="11" text-anchor="end">0%</text>
+<path d="M85 279.4H835" stroke="#dbe0e3"/><text x="75" y="283.4" font-size="11" text-anchor="end">20%</text>
+<path d="M85 225.8H835" stroke="#dbe0e3"/><text x="75" y="229.8" font-size="11" text-anchor="end">40%</text>
+<path d="M85 172.20000000000002H835" stroke="#dbe0e3"/><text x="75" y="176.20000000000002" font-size="11" text-anchor="end">60%</text>
+<path d="M85 118.6H835" stroke="#dbe0e3"/><text x="75" y="122.6" font-size="11" text-anchor="end">80%</text>
+<path d="M85 65.0H835" stroke="#dbe0e3"/><text x="75" y="69.0" font-size="11" text-anchor="end">100%</text>
+<path d="M85.0 65V333" stroke="#edf0f2"/><text x="85.0" y="351" font-size="11" text-anchor="middle">500</text>
+<path d="M235.0 65V333" stroke="#edf0f2"/><text x="235.0" y="351" font-size="11" text-anchor="middle">1,000</text>
+<path d="M385.0 65V333" stroke="#edf0f2"/><text x="385.0" y="351" font-size="11" text-anchor="middle">2,000</text>
+<path d="M535.0 65V333" stroke="#edf0f2"/><text x="535.0" y="351" font-size="11" text-anchor="middle">5,000</text>
+<path d="M685.0 65V333" stroke="#edf0f2"/><text x="685.0" y="351" font-size="11" text-anchor="middle">10,000</text>
+<path d="M835.0 65V333" stroke="#edf0f2"/><text x="835.0" y="351" font-size="11" text-anchor="middle">20,000</text>
+<path d="M85 118.6H835" stroke="#216e9a" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<polyline fill="none" stroke="#216e9a" stroke-width="2.4" points="85.00,134.43 235.00,96.89 385.00,74.45 535.00,65.54 685.00,65.54 835.00,65.54"/>
+<circle cx="85.0" cy="134.4270818094251" r="3.5" fill="#216e9a"/>
+<circle cx="235.0" cy="96.89161256628512" r="3.5" fill="#216e9a"/>
+<circle cx="385.0" cy="74.44659517603401" r="3.5" fill="#216e9a"/>
+<circle cx="535.0" cy="65.54103003351156" r="3.5" fill="#216e9a"/>
+<circle cx="685.0" cy="65.54103003351156" r="3.5" fill="#216e9a"/>
+<circle cx="835.0" cy="65.54103003351156" r="3.5" fill="#216e9a"/>
+<path d="M85 391h25" stroke="#216e9a" stroke-width="3"/><text x="118" y="395" font-size="12">Volume coverage; dashed target 80%</text>
+<path d="M85 132.0H835" stroke="#ae6128" stroke-opacity=".5" stroke-dasharray="5 4"/>
+<polyline fill="none" stroke="#ae6128" stroke-width="2.4" points="85.00,138.42 235.00,95.10 385.00,75.28 535.00,65.73 685.00,65.73 835.00,65.73"/>
+<circle cx="85.0" cy="138.42465753424656" r="3.5" fill="#ae6128"/>
+<circle cx="235.0" cy="95.10410958904109" r="3.5" fill="#ae6128"/>
+<circle cx="385.0" cy="75.27945205479449" r="3.5" fill="#ae6128"/>
+<circle cx="535.0" cy="65.73424657534247" r="3.5" fill="#ae6128"/>
+<circle cx="685.0" cy="65.73424657534247" r="3.5" fill="#ae6128"/>
+<circle cx="835.0" cy="65.73424657534247" r="3.5" fill="#ae6128"/>
+<path d="M85 411h25" stroke="#ae6128" stroke-width="3"/><text x="118" y="415" font-size="12">Days fully supplied; dashed target 75%</text>
+<text x="460" y="371" text-anchor="middle" font-size="12">Candidate storage capacity (litres; discrete tested values)</text></g></svg>
