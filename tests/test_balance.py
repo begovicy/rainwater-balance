@@ -67,3 +67,9 @@ class BalanceTests(unittest.TestCase):
             days,sha=read_series(p);self.assertEqual(len(days),2);self.assertEqual(len(sha),64)
             p.write_bytes(b"date,rain_mm,demand_l\n2026-01-01,3,4\n2026-01-03,0,5\n")
             with self.assertRaises(ValueError):read_series(p)
+
+    def test_shortage_episodes(self):
+        r=simulate(series([(0,10),(0,20),(10,10),(0,40),(0,10)]),Design(1,1),10)
+        self.assertEqual(r["shortage_episode_count"],2)
+        self.assertEqual(r["worst_shortage_episode"],{"start_date":"2026-01-04","end_date":"2026-01-05","days":2,"unmet_l":50.0})
+        self.assertIsNone(simulate(series([(10,1)]),Design(1,1),10)["worst_shortage_episode"])

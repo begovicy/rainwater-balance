@@ -20,6 +20,18 @@ Input: consecutive ISO dates and columns `date,rain_mm,demand_l`. A millimetre o
 
 [Example report](examples/sweep.json) · [Model assumptions](docs/method.md)
 
+## Computed analysis walkthrough
+
+![Animated computed example](docs/analysis.gif)
+
+The simulation now reports the number of consecutive unmet-demand episodes and the episode with the largest total unmet volume, including inclusive start/end dates and duration (earliest on ties). The animation replays the fabricated 365-day series for a 1,000 L tank; it is a scenario, not a recommendation.
+
+[MP4 video](docs/analysis.mp4) | [Full-resolution result](docs/analysis.png)
+
+Reproduce the media with Pillow and FFmpeg installed (and the solver dependencies):
+
+    python tools/render_demo.py
+
 ## Limits
 
 This is a daily accounting model, not a site-specific design or drinking-water safety assessment. Daily ordering conventions illustrate sensitivity, not guaranteed physical upper/lower bounds. The sample rainfall is fabricated, not Turkish or other measured climate data. Stress factors are scenarios, not forecasts. Local building codes, structural loads, treatment, overflow drainage, seasonal variability, water quality and site engineering are outside this model. Do not size or install critical water infrastructure solely from the results.

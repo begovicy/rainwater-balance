@@ -37,6 +37,13 @@
             "overflow_l": 72842.3,
             "volume_coverage": 0.7779873452036938,
             "day_coverage": 0.7835616438356164,
+            "shortage_episode_count": 20,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-01",
+              "end_date": "2026-05-15",
+              "days": 15,
+              "unmet_l": 1564.6
+            },
             "longest_shortage_days": 15,
             "max_daily_balance_residual_l": 1.4210854715202004e-13,
             "total_balance_residual_l": -4.320099833421409e-12
@@ -59,6 +66,13 @@
             "overflow_l": 72839.5,
             "volume_coverage": 0.776046443217802,
             "day_coverage": 0.7808219178082192,
+            "shortage_episode_count": 21,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-02",
+              "end_date": "2026-05-16",
+              "days": 15,
+              "unmet_l": 1571.3999999999999
+            },
             "longest_shortage_days": 15,
             "max_daily_balance_residual_l": 1.4210854715202004e-13,
             "total_balance_residual_l": 1.4779288903810084e-12
@@ -81,6 +95,13 @@
             "overflow_l": 51523.66,
             "volume_coverage": 0.7429163500870167,
             "day_coverage": 0.7287671232876712,
+            "shortage_episode_count": 25,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-01",
+              "end_date": "2026-05-15",
+              "days": 15,
+              "unmet_l": 1771.0600000000002
+            },
             "longest_shortage_days": 15,
             "max_daily_balance_residual_l": 1.2789769243681803e-13,
             "total_balance_residual_l": -1.1368683772161603e-12
@@ -103,6 +124,13 @@
             "overflow_l": 51521.79,
             "volume_coverage": 0.7409437245916974,
             "day_coverage": 0.726027397260274,
+            "shortage_episode_count": 26,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-02",
+              "end_date": "2026-05-16",
+              "days": 15,
+              "unmet_l": 1778.5400000000002
+            },
             "longest_shortage_days": 15,
             "max_daily_balance_residual_l": 1.4210854715202004e-13,
             "total_balance_residual_l": -5.684341886080801e-13
@@ -131,6 +159,13 @@
             "overflow_l": 67789.0,
             "volume_coverage": 0.9093024865463482,
             "day_coverage": 0.9123287671232877,
+            "shortage_episode_count": 9,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-06",
+              "end_date": "2026-05-15",
+              "days": 10,
+              "unmet_l": 1064.6
+            },
             "longest_shortage_days": 10,
             "max_daily_balance_residual_l": 2.7000623958883807e-13,
             "total_balance_residual_l": -6.821210263296962e-13
@@ -153,6 +188,13 @@
             "overflow_l": 67784.0,
             "volume_coverage": 0.9074250315793116,
             "day_coverage": 0.9095890410958904,
+            "shortage_episode_count": 10,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-07",
+              "end_date": "2026-05-16",
+              "days": 10,
+              "unmet_l": 1071.4
+            },
             "longest_shortage_days": 10,
             "max_daily_balance_residual_l": 2.7000623958883807e-13,
             "total_balance_residual_l": 1.4779288903810084e-12
@@ -175,6 +217,13 @@
             "overflow_l": 45684.32,
             "volume_coverage": 0.8829019722584465,
             "day_coverage": 0.8904109589041096,
+            "shortage_episode_count": 9,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-05",
+              "end_date": "2026-05-15",
+              "days": 11,
+              "unmet_l": 1271.0600000000002
+            },
             "longest_shortage_days": 11,
             "max_daily_balance_residual_l": 2.7000623958883807e-13,
             "total_balance_residual_l": -1.1368683772161603e-12
@@ -197,6 +246,13 @@
             "overflow_l": 45679.700000000004,
             "volume_coverage": 0.8810014456481898,
             "day_coverage": 0.8876712328767123,
+            "shortage_episode_count": 10,
+            "worst_shortage_episode": {
+              "start_date": "2026-05-06",
+              "end_date": "2026-05-16",
+              "days": 11,
+              "unmet_l": 1278.5400000000002
+            },
             "longest_shortage_days": 11,
             "max_daily_balance_residual_l": 1.7053025658242404e-13,
             "total_balance_residual_l": -5.684341886080801e-13
@@ -225,6 +281,13 @@
             "overflow_l": 63804.0,
             "volume_coverage": 0.9953885553113806,
             "day_coverage": 0.9945205479452055,
+            "shortage_episode_count": 2,
+            "worst_shortage_episode": {
+              "start_date": "2026-09-03",
+              "end_date": "2026-09-03",
+              "days": 1,
+              "unmet_l": 95.30000000000011
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 3.126388037344441e-13,
             "total_balance_residual_l": 2.7284841053187847e-12
@@ -247,6 +310,13 @@
             "overflow_l": 63802.5,
             "volume_coverage": 0.9934101619052563,
             "day_coverage": 0.9917808219178083,
+            "shortage_episode_count": 3,
+            "worst_shortage_episode": {
+              "start_date": "2026-09-04",
+              "end_date": "2026-09-04",
+              "days": 1,
+              "unmet_l": 87.10000000000007
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 3.126388037344441e-13,
             "total_balance_residual_l": 1.3642420526593924e-12
@@ -269,6 +339,13 @@
             "overflow_l": 41483.76,
             "volume_coverage": 0.9668135386499837,
             "day_coverage": 0.9643835616438357,
+            "shortage_episode_count": 4,
+            "worst_shortage_episode": {
+              "start_date": "2026-08-29",
+              "end_date": "2026-09-03",
+              "days": 6,
+              "unmet_l": 679.94
+            },
             "longest_shortage_days": 6,
             "max_daily_balance_residual_l": 3.268496584496461e-13,
             "total_balance_residual_l": -1.3642420526593924e-12
@@ -291,6 +368,13 @@
             "overflow_l": 41485.3,
             "volume_coverage": 0.9647515105371864,
             "day_coverage": 0.9616438356164384,
+            "shortage_episode_count": 5,
+            "worst_shortage_episode": {
+              "start_date": "2026-08-30",
+              "end_date": "2026-09-04",
+              "days": 6,
+              "unmet_l": 676.75
+            },
             "longest_shortage_days": 6,
             "max_daily_balance_residual_l": 3.268496584496461e-13,
             "total_balance_residual_l": -6.821210263296962e-13
@@ -319,6 +403,8 @@
             "overflow_l": 60644.1,
             "volume_coverage": 1.0,
             "day_coverage": 1.0,
+            "shortage_episode_count": 0,
+            "worst_shortage_episode": null,
             "longest_shortage_days": 0,
             "max_daily_balance_residual_l": 5.968558980384842e-13,
             "total_balance_residual_l": 3.637978807091713e-12
@@ -341,6 +427,13 @@
             "overflow_l": 60644.00000000001,
             "volume_coverage": 0.9979812312182404,
             "day_coverage": 0.9972602739726028,
+            "shortage_episode_count": 1,
+            "worst_shortage_episode": {
+              "start_date": "2026-01-01",
+              "end_date": "2026-01-01",
+              "days": 1,
+              "unmet_l": 70.0
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 6.394884621840902e-13,
             "total_balance_residual_l": -5.4569682106375694e-12
@@ -363,6 +456,8 @@
             "overflow_l": 37217.95999999999,
             "volume_coverage": 1.0,
             "day_coverage": 1.0,
+            "shortage_episode_count": 0,
+            "worst_shortage_episode": null,
             "longest_shortage_days": 0,
             "max_daily_balance_residual_l": 8.952838470577262e-13,
             "total_balance_residual_l": 5.4569682106375694e-12
@@ -385,6 +480,13 @@
             "overflow_l": 37217.85,
             "volume_coverage": 0.9979812312182404,
             "day_coverage": 0.9972602739726028,
+            "shortage_episode_count": 1,
+            "worst_shortage_episode": {
+              "start_date": "2026-01-01",
+              "end_date": "2026-01-01",
+              "days": 1,
+              "unmet_l": 77.0
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 8.242295734817162e-13,
             "total_balance_residual_l": -9.094947017729282e-13
@@ -413,6 +515,8 @@
             "overflow_l": 55644.1,
             "volume_coverage": 1.0,
             "day_coverage": 1.0,
+            "shortage_episode_count": 0,
+            "worst_shortage_episode": null,
             "longest_shortage_days": 0,
             "max_daily_balance_residual_l": 1.0516032489249483e-12,
             "total_balance_residual_l": 3.637978807091713e-12
@@ -435,6 +539,13 @@
             "overflow_l": 55644.0,
             "volume_coverage": 0.9979812312182404,
             "day_coverage": 0.9972602739726028,
+            "shortage_episode_count": 1,
+            "worst_shortage_episode": {
+              "start_date": "2026-01-01",
+              "end_date": "2026-01-01",
+              "days": 1,
+              "unmet_l": 70.0
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 1.2789769243681803e-12,
             "total_balance_residual_l": 1.8189894035458565e-12
@@ -457,6 +568,8 @@
             "overflow_l": 32217.96000000002,
             "volume_coverage": 1.0,
             "day_coverage": 1.0,
+            "shortage_episode_count": 0,
+            "worst_shortage_episode": null,
             "longest_shortage_days": 0,
             "max_daily_balance_residual_l": 1.7621459846850485e-12,
             "total_balance_residual_l": -2.1827872842550278e-11
@@ -479,6 +592,13 @@
             "overflow_l": 32217.850000000024,
             "volume_coverage": 0.9979812312182404,
             "day_coverage": 0.9972602739726028,
+            "shortage_episode_count": 1,
+            "worst_shortage_episode": {
+              "start_date": "2026-01-01",
+              "end_date": "2026-01-01",
+              "days": 1,
+              "unmet_l": 77.0
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 1.7621459846850485e-12,
             "total_balance_residual_l": -2.546585164964199e-11
@@ -507,6 +627,8 @@
             "overflow_l": 45644.09999999999,
             "volume_coverage": 1.0,
             "day_coverage": 1.0,
+            "shortage_episode_count": 0,
+            "worst_shortage_episode": null,
             "longest_shortage_days": 0,
             "max_daily_balance_residual_l": 1.6768808563938364e-12,
             "total_balance_residual_l": 7.275957614183426e-12
@@ -529,6 +651,13 @@
             "overflow_l": 45644.0,
             "volume_coverage": 0.9979812312182404,
             "day_coverage": 0.9972602739726028,
+            "shortage_episode_count": 1,
+            "worst_shortage_episode": {
+              "start_date": "2026-01-01",
+              "end_date": "2026-01-01",
+              "days": 1,
+              "unmet_l": 70.0
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 1.6768808563938364e-12,
             "total_balance_residual_l": 0.0
@@ -551,6 +680,8 @@
             "overflow_l": 22217.960000000017,
             "volume_coverage": 1.0,
             "day_coverage": 1.0,
+            "shortage_episode_count": 0,
+            "worst_shortage_episode": null,
             "longest_shortage_days": 0,
             "max_daily_balance_residual_l": 2.9842794901924208e-12,
             "total_balance_residual_l": -1.8189894035458565e-11
@@ -573,6 +704,13 @@
             "overflow_l": 22217.85000000002,
             "volume_coverage": 0.9979812312182404,
             "day_coverage": 0.9972602739726028,
+            "shortage_episode_count": 1,
+            "worst_shortage_episode": {
+              "start_date": "2026-01-01",
+              "end_date": "2026-01-01",
+              "days": 1,
+              "unmet_l": 77.0
+            },
             "longest_shortage_days": 1,
             "max_daily_balance_residual_l": 2.9842794901924208e-12,
             "total_balance_residual_l": -2.1827872842550278e-11

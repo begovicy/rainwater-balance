@@ -92,6 +92,17 @@ def simulate(days, design, capacity_l, initial_fraction=0.0, order="rain-first",
     full = active = longest = streak = 0
     max_residual = 0.0
     history = []
+    episodes = 0
+    worst = None
+    start_date = None
+    episode_deficits = []
+    def finish(end_date):
+        nonlocal worst
+        candidate={"start_date":start_date.isoformat(),"end_date":end_date.isoformat(),
+                   "days":len(episode_deficits),"unmet_l":math.fsum(episode_deficits)}
+        if worst is None or candidate["unmet_l"]>worst["unmet_l"]:
+            worst=candidate
+        episode_deficits.clear()
     for day in days:
         before = stored
         inflow = design.inflow(day.rain_mm * rain_scale)
@@ -115,15 +126,22 @@ def simulate(days, design, capacity_l, initial_fraction=0.0, order="rain-first",
             if short == 0:
                 full += 1
         if short > 0:
+            if streak==0:
+                episodes+=1
+                start_date=day.date
+            episode_deficits.append(short)
+            last_shortage_date=day.date
             streak += 1
             longest = max(streak,longest)
         else:
+            if streak:finish(last_shortage_date)
             streak = 0
         inflows.append(inflow); delivered.append(served); deficits.append(short)
         spills.append(spill); demands.append(demand)
         if timeline:
             history.append({"date":day.date.isoformat(),"inflow_l":inflow,"demand_l":demand,
                             "served_l":served,"unmet_l":short,"overflow_l":spill,"storage_l":stored})
+    if streak:finish(last_shortage_date)
     demand_sum = math.fsum(demands)
     received = math.fsum(inflows)
     supplied = math.fsum(delivered)
@@ -134,6 +152,7 @@ def simulate(days, design, capacity_l, initial_fraction=0.0, order="rain-first",
               "demand_l":demand_sum,"served_l":supplied,"unmet_l":math.fsum(deficits),"overflow_l":spilled,
               "volume_coverage":supplied/demand_sum if demand_sum else None,
               "day_coverage":full/active if active else None,
+              "shortage_episode_count":episodes,"worst_shortage_episode":worst,
               "longest_shortage_days":longest,"max_daily_balance_residual_l":max_residual,
               "total_balance_residual_l":math.fsum([start,received,-supplied,-spilled,-stored])}
     if timeline:
