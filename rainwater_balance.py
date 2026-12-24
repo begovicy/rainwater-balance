@@ -10,7 +10,7 @@ import math
 from pathlib import Path
 import sys
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 MAX_DAYS = 40000
 MAX_BYTES = 16_000_000
 ORDERS = ("rain-first", "demand-first")
